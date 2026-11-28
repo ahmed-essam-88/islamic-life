@@ -68,6 +68,7 @@ class MoreScreen extends StatelessWidget {
           const Divider(),
           ListTile(leading: const Icon(Icons.verified_outlined), title: const Text('المصادر والمراجعة'),
               onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const SourcesScreen()))),
+          const ListTile(leading: Icon(Icons.code), title: Text('المطوّر'), subtitle: Text('احمد عصام محمد توفيق حسن')),
         ]),
       );
 }
